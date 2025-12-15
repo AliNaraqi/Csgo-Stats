@@ -1,0 +1,7 @@
+match_id,map,team_name,score,kills,deaths,won,is_leader
+2579048,ancient,forZe,1,221,188,False,True
+2579048,ancient,9INE,0,188,221,False,False
+2578928,inferno,forZe,0,165,194,False,False
+2578928,inferno,ECSTATIC,1,193,165,False,True
+2579089,inferno,ECSTATIC,0,167,214,False,False
+2579089,inferno,forZe,1,213,167,False,True
